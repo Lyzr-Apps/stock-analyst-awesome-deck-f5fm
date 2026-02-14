@@ -1,0 +1,115 @@
+{
+  "agent_id": "69901da18871bc9564ecb1a3",
+  "agent_name": "Stock Analysis Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_schedule": true,
+  "schedule_id": "69901daa399dfadeac375276",
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "StockAnalysisResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "executive_summary": {
+            "type": "string",
+            "description": "Brief overview of portfolio performance"
+          },
+          "analysis_date": {
+            "type": "string",
+            "description": "Date of analysis in YYYY-MM-DD format"
+          },
+          "stocks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "symbol": {
+                  "type": "string",
+                  "description": "Stock ticker symbol"
+                },
+                "company_name": {
+                  "type": "string",
+                  "description": "Full company name"
+                },
+                "current_price": {
+                  "type": "string",
+                  "description": "Current stock price"
+                },
+                "daily_change": {
+                  "type": "string",
+                  "description": "Daily price change in dollars"
+                },
+                "daily_change_percent": {
+                  "type": "string",
+                  "description": "Daily price change percentage"
+                },
+                "trend_5day": {
+                  "type": "string",
+                  "description": "5-day price trend description"
+                },
+                "trend_30day": {
+                  "type": "string",
+                  "description": "30-day price trend description"
+                },
+                "sentiment": {
+                  "type": "string",
+                  "description": "Bullish, Bearish, or Neutral"
+                },
+                "sentiment_reasoning": {
+                  "type": "string",
+                  "description": "Brief reasoning for sentiment"
+                },
+                "key_news": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Top 2-3 recent news headlines"
+                },
+                "watch_points": {
+                  "type": "string",
+                  "description": "Key items to watch"
+                }
+              },
+              "required": [
+                "symbol",
+                "company_name",
+                "current_price",
+                "daily_change",
+                "daily_change_percent",
+                "trend_5day",
+                "trend_30day",
+                "sentiment",
+                "sentiment_reasoning",
+                "key_news",
+                "watch_points"
+              ],
+              "additionalProperties": false
+            },
+            "description": "Analysis for each stock"
+          },
+          "market_overview": {
+            "type": "string",
+            "description": "Brief overview of overall market conditions"
+          },
+          "email_status": {
+            "type": "string",
+            "description": "Status of email delivery"
+          }
+        },
+        "required": [
+          "executive_summary",
+          "analysis_date",
+          "stocks",
+          "market_overview",
+          "email_status"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

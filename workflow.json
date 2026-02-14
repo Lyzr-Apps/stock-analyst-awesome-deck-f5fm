@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "scheduled_trigger",
+      "type": "Input",
+      "label": "Scheduled Trigger (Daily 7:00 AM)",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "stock_analysis_agent",
+      "type": "Agent",
+      "label": "Stock Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "email_output",
+      "type": "Output",
+      "label": "Email Delivered",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "scheduled_trigger",
+      "target": "stock_analysis_agent"
+    },
+    {
+      "source": "stock_analysis_agent",
+      "target": "email_output"
+    }
+  ]
+}

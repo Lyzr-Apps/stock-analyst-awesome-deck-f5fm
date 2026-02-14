@@ -1,0 +1,54 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "69901da18871bc9564ecb1a3",
+  "description": "Researches specified stocks, analyzes price movements, gathers relevant news, assesses market sentiment, and compiles a comprehensive morning briefing report that is sent via email",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "analysis_date": "string",
+    "stocks": [
+      {
+        "symbol": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "daily_change": "string",
+        "daily_change_percent": "string",
+        "trend_5day": "string",
+        "trend_30day": "string",
+        "sentiment": "string",
+        "sentiment_reasoning": "string",
+        "key_news": [
+          "string"
+        ],
+        "watch_points": "string"
+      }
+    ],
+    "market_overview": "string",
+    "email_status": "string"
+  },
+  "example_response": {
+    "executive_summary": "Briefoverview of portfolio performance",
+    "analysis_date": "Date of analysis in YYYY-MM-DD format",
+    "stocks": [
+      {
+        "symbol": "Stock ticker symbol",
+        "company_name": "Full company name",
+        "current_price": "Current stock price",
+        "daily_change": "Daily price change in dollars",
+        "daily_change_percent": "Daily price change percentage",
+        "trend_5day": "5-day price trend description",
+        "trend_30day": "30-day price trend description",
+        "sentiment": "Bullish, Bearish, or Neutral",
+        "sentiment_reasoning": "Brief reasoning for sentiment",
+        "key_news": [
+          "sample string"
+        ],
+        "watch_points": "Key items to watch"
+      }
+    ],
+    "market_overview": "Brief overview of overall market conditions",
+    "email_status": "Status of email delivery"
+  }
+}
