@@ -64,62 +64,95 @@ interface HistoryEntry {
 // ─── Sample Data ─────────────────────────────────────────────────────────────
 
 const SAMPLE_ANALYSIS: StockAnalysisResponse = {
-  executive_summary: 'Portfolio shows mixed performance today. AAPL leads with strong gains following positive earnings guidance, while TSLA faces headwinds from increased competition concerns. Overall market sentiment remains cautiously optimistic amid stable macroeconomic indicators.',
+  executive_summary: 'Nifty 50 portfolio shows mixed performance today. RELIANCE leads with strong gains following robust refining margins and Jio subscriber additions, while ICICIBANK faces mild profit-booking pressure. Overall market sentiment remains cautiously optimistic with FII flows turning net positive and RBI maintaining an accommodative stance.',
   analysis_date: '2026-02-14',
   stocks: [
     {
-      symbol: 'AAPL',
-      company_name: 'Apple Inc.',
-      current_price: '$198.52',
-      daily_change: '+$3.47',
-      daily_change_percent: '+1.78%',
-      trend_5day: 'Steady uptrend with 3 consecutive green days, supported by strong volume',
-      trend_30day: 'Recovering from January dip, now trading above 20-day moving average',
+      symbol: 'RELIANCE',
+      company_name: 'Reliance Industries Ltd.',
+      current_price: '2,847.50',
+      daily_change: '+42.35',
+      daily_change_percent: '+1.51%',
+      trend_5day: 'Steady uptrend with 3 consecutive green sessions, supported by strong delivery volumes',
+      trend_30day: 'Recovering from January correction, now trading above 20-DMA with positive breadth',
       sentiment: 'Bullish',
-      sentiment_reasoning: 'Strong iPhone 17 pre-order numbers and positive services revenue growth trajectory support continued upside momentum',
+      sentiment_reasoning: 'Strong Q3 earnings beat driven by Jio ARPU improvement and refining margin expansion. New energy vertical gaining traction with green hydrogen projects.',
       key_news: [
-        'Apple announces record services revenue for Q1 2026',
-        'iPhone 17 pre-orders exceed analyst expectations by 15%',
-        'Apple Vision Pro 2 launch date confirmed for March'
+        'Jio Platforms adds 12 million subscribers in Q3 FY26, ARPU rises to Rs 215',
+        'Reliance Retail posts 18% YoY revenue growth with store expansion on track',
+        'Green hydrogen plant commissioning expected by Q1 FY27'
       ],
-      watch_points: 'Watch for resistance at $200 level. Earnings call on Feb 20 could be a catalyst.'
+      watch_points: 'Watch for resistance at Rs 2,900 level. AGM announcements expected next month could be a major catalyst.'
     },
     {
-      symbol: 'GOOGL',
-      company_name: 'Alphabet Inc.',
-      current_price: '$182.30',
-      daily_change: '+$1.12',
-      daily_change_percent: '+0.62%',
-      trend_5day: 'Consolidating near all-time highs with decreasing volatility',
-      trend_30day: 'Strong uptrend driven by AI cloud revenue growth',
+      symbol: 'TCS',
+      company_name: 'Tata Consultancy Services Ltd.',
+      current_price: '4,125.80',
+      daily_change: '+28.60',
+      daily_change_percent: '+0.70%',
+      trend_5day: 'Consolidating near 52-week highs with decreasing volatility',
+      trend_30day: 'Strong uptrend driven by deal pipeline recovery and margin expansion',
       sentiment: 'Bullish',
-      sentiment_reasoning: 'Google Cloud AI services adoption accelerating, Gemini 3 launch driving developer interest',
+      sentiment_reasoning: 'Large deal wins accelerating with AI-driven transformation projects. Attrition at 3-year low supporting margin outlook.',
       key_news: [
-        'Google Cloud reports 35% YoY revenue growth in AI services',
-        'Gemini 3 Ultra receives strong developer adoption metrics'
+        'TCS wins USD 2.5 billion mega-deal with European financial services client',
+        'AI and GenAI revenue contribution crosses 5% of total revenue'
       ],
-      watch_points: 'Antitrust ruling expected next month could introduce volatility. Monitor cloud margin expansion.'
+      watch_points: 'Monitor US IT spending outlook and H-1B visa policy developments. EBIT margin sustainability above 26% is key.'
     },
     {
-      symbol: 'TSLA',
-      company_name: 'Tesla, Inc.',
-      current_price: '$241.85',
-      daily_change: '-$5.63',
-      daily_change_percent: '-2.27%',
-      trend_5day: 'Downtrend with increasing sell volume, testing support at $240',
-      trend_30day: 'Range-bound between $235-$260 with bearish divergence on RSI',
+      symbol: 'HDFCBANK',
+      company_name: 'HDFC Bank Ltd.',
+      current_price: '1,742.15',
+      daily_change: '+12.90',
+      daily_change_percent: '+0.75%',
+      trend_5day: 'Gradual uptrend with improving FII buying interest post merger integration',
+      trend_30day: 'Breaking out from 3-month consolidation range with rising volumes',
+      sentiment: 'Bullish',
+      sentiment_reasoning: 'Post-merger deposit growth normalizing, NIM stabilizing. Credit growth in retail and MSME segments remains healthy.',
+      key_news: [
+        'HDFC Bank deposit growth improves to 16% YoY in Q3 FY26',
+        'MSME loan book crosses Rs 4 lakh crore milestone',
+        'RBI comfortable with merged entity liquidity position'
+      ],
+      watch_points: 'Key support at Rs 1,700. Watch for NIM trajectory in Q4 results and RBI credit policy impact.'
+    },
+    {
+      symbol: 'INFY',
+      company_name: 'Infosys Ltd.',
+      current_price: '1,895.40',
+      daily_change: '-15.20',
+      daily_change_percent: '-0.80%',
+      trend_5day: 'Mild correction after hitting 52-week high, profit-booking evident',
+      trend_30day: 'Overall uptrend intact, RSI cooling from overbought levels',
+      sentiment: 'Neutral',
+      sentiment_reasoning: 'Strong deal pipeline but margin pressure from wage hikes and fresher onboarding. Guidance raise expected but partially priced in.',
+      key_news: [
+        'Infosys raises FY26 revenue guidance to 4.5-5% in constant currency',
+        'Topaz AI platform adoption driving consulting revenue growth'
+      ],
+      watch_points: 'Watch for support at Rs 1,860. Wage hike impact on Q4 margins will be critical for re-rating.'
+    },
+    {
+      symbol: 'ICICIBANK',
+      company_name: 'ICICI Bank Ltd.',
+      current_price: '1,268.30',
+      daily_change: '-18.45',
+      daily_change_percent: '-1.43%',
+      trend_5day: 'Mild profit-booking after 8% rally in prior two weeks',
+      trend_30day: 'Range-bound between Rs 1,240-1,300 with bearish divergence on RSI',
       sentiment: 'Bearish',
-      sentiment_reasoning: 'Increased competition in China market and delayed Robotaxi timeline weighing on sentiment',
+      sentiment_reasoning: 'Valuation premium narrowing as peers catch up on digital metrics. Rising credit costs in unsecured retail segment a near-term concern.',
       key_news: [
-        'BYD overtakes Tesla in global EV sales for Q4 2025',
-        'Tesla delays full self-driving robotaxi service to Q3 2026',
-        'Cybertruck recall affects 45,000 units'
+        'ICICI Bank unsecured retail NPAs show uptick in Q3 FY26',
+        'iMobile Pay crosses 60 million transacting users',
+        'SEBI flags related-party transaction compliance review'
       ],
-      watch_points: 'Critical support at $235. Energy storage segment growth could offset vehicle margin compression.'
+      watch_points: 'Critical support at Rs 1,240. Asset quality trends in credit cards and personal loans segment need monitoring.'
     }
   ],
-  market_overview: 'Major indices trading near all-time highs. S&P 500 up 0.4%, Nasdaq up 0.6%. Fed holding rates steady with signals of potential cut in Q2. VIX at 14.2 indicates low market anxiety. Tech sector outperforming with AI-related stocks leading gains.',
-  email_status: 'Morning briefing delivered successfully to investor@example.com at 7:02 AM ET'
+  market_overview: 'Nifty 50 trading at 23,850, up 0.35%. Bank Nifty up 0.52% at 51,200. FIIs net buyers at Rs 1,240 Cr, DIIs bought Rs 890 Cr. India VIX at 13.8, indicating low market anxiety. RBI held rates steady at 6.25% with accommodative stance. Rupee at 83.15 against USD. IT and Banking sectors outperforming, FMCG under pressure from rural demand concerns.',
+  email_status: 'Morning briefing delivered successfully to investor@example.com at 7:02 AM IST'
 }
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
@@ -295,7 +328,7 @@ function MetricCard({ label, value, icon, color }: { label: string; value: strin
 function HistoryItem({ entry, onView }: { entry: HistoryEntry; onView: () => void }) {
   const data = entry?.data
   const stockCount = Array.isArray(data?.stocks) ? data.stocks.length : 0
-  const dateStr = entry?.date ? new Date(entry.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'Unknown date'
+  const dateStr = entry?.date ? new Date(entry.date).toLocaleDateString('en-IN', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'Unknown date'
 
   return (
     <div className="flex items-center justify-between py-3 px-1 border-b border-border/50 last:border-0">
@@ -319,7 +352,7 @@ function HistoryItem({ entry, onView }: { entry: HistoryEntry; onView: () => voi
 // ─── Execution Log Item ──────────────────────────────────────────────────────
 
 function LogItem({ log }: { log: ExecutionLog }) {
-  const dateStr = log?.executed_at ? new Date(log.executed_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'Unknown'
+  const dateStr = log?.executed_at ? new Date(log.executed_at).toLocaleDateString('en-IN', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'Unknown'
 
   return (
     <div className="flex items-center justify-between py-2 px-1 border-b border-border/50 last:border-0">
@@ -362,7 +395,7 @@ export default function Page() {
   const [triggeringSchedule, setTriggeringSchedule] = useState(false)
 
   // Settings state
-  const [watchlist, setWatchlist] = useState<string[]>(['AAPL', 'GOOGL', 'TSLA'])
+  const [watchlist, setWatchlist] = useState<string[]>(['RELIANCE', 'TCS', 'HDFCBANK', 'INFY', 'ICICIBANK'])
   const [email, setEmail] = useState('')
   const [newSymbol, setNewSymbol] = useState('')
   const [settingsSaved, setSettingsSaved] = useState(false)
@@ -426,7 +459,7 @@ export default function Page() {
   // Run analysis
   const runAnalysis = useCallback(async () => {
     if (watchlist.length === 0) {
-      setError('Add at least one stock symbol to your watchlist.')
+      setError('Add at least one Nifty 50 stock symbol to your watchlist.')
       return
     }
     setAnalyzing(true)
@@ -435,9 +468,9 @@ export default function Page() {
     setViewingHistory(null)
 
     const symbols = watchlist.join(', ')
-    const today = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })
+    const today = new Date().toLocaleDateString('en-IN', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })
     const emailPart = email ? ` and send the morning briefing report to ${email}` : ''
-    const message = `Analyze the following stocks${emailPart}. Stocks: ${symbols}. Today's date: ${today}.`
+    const message = `Analyze the following Nifty 50 stocks on NSE (National Stock Exchange of India)${emailPart}. Stocks: ${symbols}. Today's date: ${today}. Provide all prices in INR.`
 
     try {
       const result = await callAIAgent(message, AGENT_ID)
@@ -499,8 +532,8 @@ export default function Page() {
   const addSymbol = useCallback(() => {
     const sym = newSymbol.trim().toUpperCase()
     if (!sym) return
-    if (!/^[A-Z]{1,5}$/.test(sym)) {
-      setSettingsError('Symbol must be 1-5 uppercase letters.')
+    if (!/^[A-Z][A-Z0-9&]{0,14}$/.test(sym)) {
+      setSettingsError('Enter a valid NSE ticker symbol (e.g., RELIANCE, M&M, SBIN).')
       return
     }
     if (watchlist.includes(sym)) {
@@ -550,8 +583,8 @@ export default function Page() {
               <BarChart3 className="w-5 h-5 text-primary-foreground" />
             </div>
             <div>
-              <h1 className="text-lg font-bold tracking-tight">StockPulse</h1>
-              <p className="text-xs text-muted-foreground">Portfolio Intelligence</p>
+              <h1 className="text-lg font-bold tracking-tight">NiftyPulse</h1>
+              <p className="text-xs text-muted-foreground">Nifty 50 Intelligence</p>
             </div>
           </div>
         </div>
@@ -593,7 +626,7 @@ export default function Page() {
           <p className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Agent</p>
           <div className="flex items-center gap-2">
             <div className={cn('w-2 h-2 rounded-full', activeAgentId === AGENT_ID ? 'bg-amber-400 animate-pulse' : 'bg-emerald-500')} />
-            <span className="text-xs">Stock Analysis Agent</span>
+            <span className="text-xs">Nifty 50 Analysis Agent</span>
           </div>
           <p className="text-[10px] text-muted-foreground font-mono">{AGENT_ID}</p>
         </div>
@@ -611,7 +644,7 @@ export default function Page() {
                     <Clock className="w-4 h-4 text-primary" />
                     <span className="text-xs text-muted-foreground">Next Run:</span>
                     <span className="text-xs font-medium">
-                      {scheduleLoading ? 'Loading...' : (scheduleData?.next_run_time ? new Date(scheduleData.next_run_time).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', timeZoneName: 'short' }) : 'Not scheduled')}
+                      {scheduleLoading ? 'Loading...' : (scheduleData?.next_run_time ? new Date(scheduleData.next_run_time).toLocaleString('en-IN', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', timeZoneName: 'short' }) : 'Not scheduled')}
                     </span>
                   </div>
                   <div className="backdrop-blur-[16px] bg-card/75 border border-white/[0.18] shadow-sm rounded-xl px-4 py-2 flex items-center gap-2">
@@ -691,8 +724,8 @@ export default function Page() {
                     <CardContent className="py-12 flex flex-col items-center gap-4">
                       <Loader2 className="w-10 h-10 text-primary animate-spin" />
                       <div className="text-center">
-                        <p className="font-semibold">Running Portfolio Analysis</p>
-                        <p className="text-sm text-muted-foreground mt-1">Researching stocks, gathering news, assessing sentiment...</p>
+                        <p className="font-semibold">Running Nifty 50 Analysis</p>
+                        <p className="text-sm text-muted-foreground mt-1">Researching NSE stocks, gathering news, assessing FII/DII sentiment...</p>
                       </div>
                       <div className="w-48">
                         <Skeleton className="h-2 rounded-full" />
@@ -708,8 +741,8 @@ export default function Page() {
                         <BarChart3 className="w-8 h-8 text-primary" />
                       </div>
                       <div className="text-center">
-                        <p className="font-semibold text-lg">Run Your First Analysis</p>
-                        <p className="text-sm text-muted-foreground mt-1 max-w-md">Click "Analyze Now" to get a comprehensive briefing on your portfolio stocks, including price movements, sentiment, and key news.</p>
+                        <p className="font-semibold text-lg">Run Your First Nifty 50 Analysis</p>
+                        <p className="text-sm text-muted-foreground mt-1 max-w-md">Click "Analyze Now" to get a comprehensive briefing on your Nifty 50 stocks, including NSE price movements, sentiment, FII/DII activity, and key news.</p>
                       </div>
                       <Button onClick={runAnalysis} disabled={analyzing} className="mt-2 gap-2">
                         <Play className="w-4 h-4" />
@@ -746,7 +779,7 @@ export default function Page() {
 
                     {/* Stock Cards */}
                     <div className="space-y-3">
-                      <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider px-1">Stock Analysis</h3>
+                      <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider px-1">Nifty 50 Stock Analysis</h3>
                       {Array.isArray(displayAnalysis?.stocks) && displayAnalysis.stocks.map((stock, i) => (
                         <StockCard key={stock?.symbol ?? i} stock={stock} />
                       ))}
@@ -758,7 +791,7 @@ export default function Page() {
                         <CardHeader className="pb-3">
                           <CardTitle className="text-base font-semibold flex items-center gap-2">
                             <TrendingUp className="w-4 h-4 text-primary" />
-                            Market Overview
+                            Indian Market Overview
                           </CardTitle>
                         </CardHeader>
                         <CardContent>
@@ -790,7 +823,7 @@ export default function Page() {
                         <Clock className="w-4 h-4 text-primary" />
                         Schedule Management
                       </CardTitle>
-                      <CardDescription className="text-xs">Manage your automated daily analysis</CardDescription>
+                      <CardDescription className="text-xs">Manage your automated daily Nifty 50 analysis</CardDescription>
                     </CardHeader>
                     <CardContent className="space-y-4">
                       {scheduleLoading ? (
@@ -805,7 +838,7 @@ export default function Page() {
                             <div className="space-y-0.5">
                               <p className="text-sm font-medium">Schedule Active</p>
                               <p className="text-xs text-muted-foreground">
-                                {scheduleData?.cron_expression ? cronToHuman(scheduleData.cron_expression) : 'Every day at 7:00'} (ET)
+                                {scheduleData?.cron_expression ? cronToHuman(scheduleData.cron_expression) : 'Every day at 7:00'} (IST)
                               </p>
                             </div>
                             <Switch
@@ -820,7 +853,7 @@ export default function Page() {
                               <p className="text-xs text-muted-foreground">Next Run</p>
                               <p className="text-sm font-medium">
                                 {scheduleData?.next_run_time
-                                  ? new Date(scheduleData.next_run_time).toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' })
+                                  ? new Date(scheduleData.next_run_time).toLocaleString('en-IN', { weekday: 'short', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' })
                                   : 'N/A'}
                               </p>
                             </div>
@@ -858,7 +891,7 @@ export default function Page() {
                         <History className="w-4 h-4 text-primary" />
                         Analysis History
                       </CardTitle>
-                      <CardDescription className="text-xs">Past portfolio analysis reports</CardDescription>
+                      <CardDescription className="text-xs">Past Nifty 50 analysis reports</CardDescription>
                     </CardHeader>
                     <CardContent>
                       {analysisHistory.length > 0 ? (
@@ -899,7 +932,7 @@ export default function Page() {
               <div className="space-y-6 max-w-2xl">
                 <div>
                   <h2 className="text-xl font-bold tracking-tight">Settings</h2>
-                  <p className="text-sm text-muted-foreground mt-1">Configure your stock watchlist and delivery preferences.</p>
+                  <p className="text-sm text-muted-foreground mt-1">Configure your Nifty 50 watchlist and delivery preferences.</p>
                 </div>
 
                 {/* Stock Watchlist */}
@@ -907,19 +940,19 @@ export default function Page() {
                   <CardHeader>
                     <CardTitle className="text-base font-semibold flex items-center gap-2">
                       <BarChart3 className="w-4 h-4 text-primary" />
-                      Stock Watchlist
+                      Nifty 50 Watchlist
                     </CardTitle>
-                    <CardDescription className="text-xs">Add stock ticker symbols to track in your daily briefing.</CardDescription>
+                    <CardDescription className="text-xs">Add Nifty 50 ticker symbols (NSE) to track in your daily briefing.</CardDescription>
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <div className="flex gap-2">
                       <Input
-                        placeholder="Enter symbol (e.g., MSFT)"
+                        placeholder="Enter symbol (e.g., SBIN)"
                         value={newSymbol}
                         onChange={(e) => setNewSymbol(e.target.value.toUpperCase())}
                         onKeyDown={(e) => { if (e.key === 'Enter') addSymbol() }}
                         className="flex-1"
-                        maxLength={5}
+                        maxLength={15}
                       />
                       <Button onClick={addSymbol} className="gap-1.5">
                         <Plus className="w-4 h-4" />
@@ -936,7 +969,7 @@ export default function Page() {
                         </Badge>
                       ))}
                       {watchlist.length === 0 && (
-                        <p className="text-xs text-muted-foreground">No symbols added. Add at least one stock to track.</p>
+                        <p className="text-xs text-muted-foreground">No symbols added. Add at least one Nifty 50 stock to track.</p>
                       )}
                     </div>
                   </CardContent>
@@ -968,7 +1001,7 @@ export default function Page() {
                       <div>
                         <p className="text-sm font-medium">Daily Delivery Schedule</p>
                         <p className="text-xs text-muted-foreground">
-                          {scheduleData?.cron_expression ? cronToHuman(scheduleData.cron_expression) : 'Every day at 7:00'} (America/New_York)
+                          {scheduleData?.cron_expression ? cronToHuman(scheduleData.cron_expression) : 'Every day at 7:00'} (Asia/Kolkata)
                         </p>
                       </div>
                     </div>
